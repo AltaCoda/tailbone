@@ -1,14 +1,6 @@
-Sponsored by [Bench47](https://bench47.com/)
-<div>
-  <img alt="Bench47 Logo" src="https://markbase-cdn.s3.us-east-2.amazonaws.com/brand/bench47-logo-light.png" width="300"/>
-</div>
-
-Sponsored by [Cloud 66](https://cloud66.com)
-<div>
-    <img alt="Cloud 66 Logo" src="https://s3.us-east-1.amazonaws.com/cdn.cloud66.com/images/cloud66_logo_150.png" width="150"/>
-</div>
-
 # Tailbone
+
+[![Contributing with AI? Use Bench47](https://bench47.com/gh/altacoda/tailbone/badge.svg)](https://bench47.com/p/altacoda/tailbone/)
 
 Tailbone is a JWT issuer that uses Tailscale as identity provider.
 
@@ -298,3 +290,11 @@ We welcome contributions to Tailbone! Here's how you can help:
 
 - Open an issue for bugs or feature requests
 - Check existing issues and PRs before creating new ones
+
+## Sponsors
+
+<p>
+  <a href="https://bench47.com/"><img alt="Bench47" src="https://markbase-cdn.s3.us-east-2.amazonaws.com/brand/bench47-logo-light.png" height="30"/></a>
+  &nbsp;&nbsp;
+  <a href="https://cloud66.com"><img alt="Cloud 66" src="https://s3.us-east-1.amazonaws.com/cdn.cloud66.com/images/cloud66_logo_150.png" height="30"/></a>
+</p>
